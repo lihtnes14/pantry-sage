@@ -1,0 +1,58 @@
+# Notebooks (contain experimental keys)
+*.ipynb
+notebooks/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.tokens.json
+swiggy-auth/.tokens.json
+
+# Databases & SQLite
+data/*.db
+data/*.db-wal
+data/*.db-shm
+shopping.db
+*.sqlite3
+*.db
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Node & Package Managers
+node_modules/
+frontend/node_modules/
+swiggy-auth/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+frontend/dist/
+dist/
+build/
+.cache/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating System & IDE
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.idea/
+.vscode/
+*.swp
+*.swo
