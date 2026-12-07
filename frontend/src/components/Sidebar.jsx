@@ -120,7 +120,7 @@ export default function Sidebar({
                 </p>
 
                 <a
-                  href="http://localhost:3001/login"
+                  href={`${import.meta.env.VITE_SWIGGY_AUTH_URL || 'http://localhost:3001'}/login`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-2 px-3 bg-slate-900 dark:bg-slate-750 hover:bg-slate-800 dark:hover:bg-slate-700 text-white rounded-xl text-xs font-medium flex items-center justify-center gap-1.5 transition shadow-xs"

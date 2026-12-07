@@ -7,8 +7,9 @@ ENV_FILE = BASE_DIR / ".env"
 
 class Settings(BaseSettings):
     # App Settings
-    APP_NAME: str = "Swiggy AI Chef Assistant"
-    APP_DEBUG: bool = True
+    APP_NAME: str = "Pantry Sage"
+    APP_DEBUG: bool = False
+    CORS_ORIGINS: str = "*"
     
     # OpenAI & LLM Settings
     OPENAI_API_KEY: str

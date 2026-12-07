@@ -24,10 +24,11 @@ app = FastAPI(
     lifespan=lifespan
 )
 
-# Enable CORS for Streamlit frontend
+# Enable CORS for React frontend (comma-separated origins via CORS_ORIGINS env var)
+cors_origins = [origin.strip() for origin in settings.CORS_ORIGINS.split(",") if origin.strip()]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=cors_origins or ["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
