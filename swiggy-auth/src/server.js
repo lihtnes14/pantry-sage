@@ -17,6 +17,11 @@ import {
 
 const app = express();
 
+// Health check for Render
+app.get("/health", (req, res) => {
+    res.json({ status: "healthy", service: "swiggy-auth" });
+});
+
 // Temporary OAuth session storage
 const pendingAuth = new Map();
 
